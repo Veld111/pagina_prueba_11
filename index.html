@@ -3,251 +3,238 @@
 <html class="light" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>ProIntake Solutions | Professional Intake Systems</title>
+<title>ProIntake | Precision Intake for Professional Success</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            "colors": {
-                    "tertiary-container": "#613c0f",
-                    "tertiary": "#462700",
-                    "surface-variant": "#e1e3e4",
-                    "inverse-surface": "#2e3132",
-                    "background": "#f8f9fa",
-                    "on-surface": "#191c1d",
-                    "inverse-on-surface": "#f0f1f2",
-                    "primary": "#003242",
-                    "primary-fixed": "#bce9ff",
-                    "primary-container": "#0d4a5e",
-                    "tertiary-fixed": "#ffdcbd",
-                    "on-secondary": "#ffffff",
-                    "surface-container-highest": "#e1e3e4",
-                    "surface": "#f8f9fa",
-                    "surface-container": "#edeeef",
-                    "on-primary": "#ffffff",
-                    "on-secondary-fixed": "#0e1e1e",
-                    "on-primary-fixed-variant": "#124d61",
-                    "primary-fixed-dim": "#9bcee6",
-                    "on-tertiary-container": "#dca771",
-                    "surface-container-high": "#e7e8e9",
-                    "surface-tint": "#306579",
-                    "error": "#ba1a1a",
-                    "on-tertiary-fixed": "#2c1600",
-                    "on-tertiary": "#ffffff",
-                    "surface-dim": "#d9dadb",
-                    "on-error": "#ffffff",
-                    "on-secondary-fixed-variant": "#3a4a49",
-                    "on-secondary-container": "#576867",
-                    "tertiary-fixed-dim": "#f3bc84",
-                    "outline-variant": "#c0c8cc",
-                    "surface-container-lowest": "#ffffff",
-                    "error-container": "#ffdad6",
-                    "on-primary-fixed": "#001f2a",
-                    "outline": "#71787c",
-                    "surface-container-low": "#f3f4f5",
-                    "on-surface-variant": "#40484c",
-                    "secondary-fixed-dim": "#b8cac9",
-                    "on-error-container": "#93000a",
-                    "on-tertiary-fixed-variant": "#643e11",
-                    "on-background": "#191c1d",
-                    "surface-bright": "#f8f9fa",
-                    "secondary": "#516161",
-                    "secondary-fixed": "#d4e6e5",
-                    "secondary-container": "#d4e6e5",
-                    "inverse-primary": "#9bcee6",
-                    "on-primary-container": "#86b9d0"
-            },
-            "borderRadius": {
-                    "DEFAULT": "0.125rem",
-                    "lg": "0.25rem",
-                    "xl": "0.5rem",
-                    "full": "0.75rem"
-            },
-            "spacing": {
-                    "gutter": "24px",
-                    "section-padding": "80px",
-                    "container-max": "1200px",
-                    "margin-mobile": "16px",
-                    "unit": "8px"
-            },
-            "fontFamily": {
-                    "label-sm": ["Inter"],
-                    "body-md": ["Inter"],
-                    "button": ["Inter"],
-                    "h2": ["Manrope"],
-                    "body-lg": ["Inter"],
-                    "h1": ["Manrope"]
-            },
-            "fontSize": {
-                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "500"}],
-                    "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
-                    "button": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "600"}],
-                    "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
-                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
-                    "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}]
-            }
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "tertiary-fixed": "#ffdcbd",
+                  "on-surface": "#191c1d",
+                  "surface-tint": "#306579",
+                  "surface-container-low": "#f3f4f5",
+                  "secondary": "#516161",
+                  "background": "#f8f9fa",
+                  "on-error": "#ffffff",
+                  "on-primary-fixed": "#001f2a",
+                  "surface-container": "#edeeef",
+                  "surface-container-highest": "#e1e3e4",
+                  "on-secondary-fixed": "#0e1e1e",
+                  "primary-fixed-dim": "#9bcee6",
+                  "on-secondary-container": "#576867",
+                  "tertiary-fixed-dim": "#f3bc84",
+                  "on-tertiary-fixed": "#2c1600",
+                  "inverse-on-surface": "#f0f1f2",
+                  "surface-container-high": "#e7e8e9",
+                  "primary-fixed": "#bce9ff",
+                  "primary": "#003242",
+                  "on-background": "#191c1d",
+                  "on-surface-variant": "#40484c",
+                  "surface-bright": "#f8f9fa",
+                  "error": "#ba1a1a",
+                  "primary-container": "#0d4a5e",
+                  "surface-container-lowest": "#ffffff",
+                  "on-primary-container": "#86b9d0",
+                  "inverse-primary": "#9bcee6",
+                  "tertiary-container": "#613c0f",
+                  "outline": "#71787c",
+                  "on-secondary": "#ffffff",
+                  "outline-variant": "#c0c8cc",
+                  "inverse-surface": "#2e3132",
+                  "tertiary": "#462700",
+                  "secondary-fixed": "#d4e6e5",
+                  "on-secondary-fixed-variant": "#3a4a49",
+                  "surface-dim": "#d9dadb",
+                  "secondary-fixed-dim": "#b8cac9",
+                  "secondary-container": "#d4e6e5",
+                  "surface": "#f8f9fa",
+                  "on-primary": "#ffffff",
+                  "surface-variant": "#e1e3e4",
+                  "on-error-container": "#93000a",
+                  "error-container": "#ffdad6",
+                  "on-tertiary-fixed-variant": "#643e11",
+                  "on-tertiary-container": "#dca771",
+                  "on-tertiary": "#ffffff",
+                  "on-primary-fixed-variant": "#124d61"
           },
+          "borderRadius": {
+                  "DEFAULT": "0.125rem",
+                  "lg": "0.25rem",
+                  "xl": "0.5rem",
+                  "full": "0.75rem"
+          },
+          "spacing": {
+                  "section-padding": "80px",
+                  "container-max": "1200px",
+                  "margin-mobile": "16px",
+                  "gutter": "24px",
+                  "unit": "8px"
+          },
+          "fontFamily": {
+                  "h2": ["system-ui", "sans-serif"],
+                  "button": ["system-ui", "sans-serif"],
+                  "h1": ["system-ui", "sans-serif"],
+                  "label-sm": ["system-ui", "sans-serif"],
+                  "body-md": ["system-ui", "sans-serif"],
+                  "body-lg": ["system-ui", "sans-serif"]
+          },
+          "fontSize": {
+                  "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                  "button": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                  "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                  "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                  "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                  "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}]
+          }
         },
-      }
-    </script>
+      },
+    }
+  </script>
 <style>
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-        }
-        body {
-            background-color: #f8f9fa;
-            color: #191c1d;
-        }
-    </style>
-</head>
-<body class="font-body-md text-body-md overflow-x-hidden">
+    body {
+      background-color: #f8f9fa;
+      color: #191c1d;
+    }
+  </style>
+
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head>
+<body class="font-body-md text-on-surface">
 <!-- TopNavBar -->
-<nav class="bg-white dark:bg-slate-950 border-b border-[#E0E2E0] dark:border-slate-800 docked full-width top-0 w-full z-50 fixed">
-<div class="max-w-7xl mx-auto px-8 flex justify-between items-center h-20">
-<div class="text-xl font-bold text-[#0D4A5E] dark:text-cyan-100 font-['Manrope']">ProIntake</div>
-<div class="hidden md:flex items-center gap-8 font-['Manrope'] text-sm font-medium tracking-tight">
-<a class="text-[#0D4A5E] dark:text-cyan-400 border-b-2 border-[#0D4A5E] dark:border-cyan-400 pb-1 transition-all duration-200 active:scale-95" href="#">Home</a>
-<a class="text-slate-600 dark:text-slate-400 hover:text-[#0D4A5E] dark:hover:text-cyan-300 transition-colors transition-all duration-200 active:scale-95" href="#">Solutions</a>
-<a class="text-slate-600 dark:text-slate-400 hover:text-[#0D4A5E] dark:hover:text-cyan-300 transition-colors transition-all duration-200 active:scale-95" href="#">Expertise</a>
-<a class="text-slate-600 dark:text-slate-400 hover:text-[#0D4A5E] dark:hover:text-cyan-300 transition-colors transition-all duration-200 active:scale-95" href="#">Contact</a>
+<header class="bg-white border-b border-slate-200 fixed top-0 left-0 right-0 z-50">
+<nav class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-extrabold tracking-tighter text-[#0D4A5E]">ProIntake</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-sans text-sm tracking-tight text-[#0D4A5E] font-semibold border-b-2 border-[#0D4A5E] pb-1" href="#">Home</a>
+<a class="font-sans text-sm tracking-tight text-slate-600 hover:text-[#0D4A5E] transition-all duration-200" href="solutions.html">Solutions</a>
+<a class="font-sans text-sm tracking-tight text-slate-600 hover:text-[#0D4A5E] transition-all duration-200" href="#">Expertise</a>
+<a class="font-sans text-sm tracking-tight text-slate-600 hover:text-[#0D4A5E] transition-all duration-200" href="#">Contact</a>
 </div>
-<button class="bg-primary-container text-on-primary font-button text-button px-6 py-3 rounded hover:bg-primary transition-all duration-200 active:scale-95">
-                Get Started
-            </button>
-</div>
+<button class="bg-primary-container text-white px-6 py-2 rounded-lg font-button text-button hover:opacity-90 active:scale-[0.99] transition-all">
+        Get Started
+      </button>
 </nav>
+</header>
 <main class="pt-20">
 <!-- Hero Section -->
-<section class="relative bg-white overflow-hidden py-section-padding">
+<section class="relative bg-white py-[80px] overflow-hidden">
 <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<div class="lg:col-span-6 z-10">
+<div class="lg:col-span-7">
 <h1 class="font-h1 text-h1 text-primary mb-6">Precision Intake for Professional Success</h1>
 <p class="font-body-lg text-body-lg text-secondary mb-8 max-w-xl">
-                        Streamline your client onboarding with intelligent, high-conversion intake systems designed for modern professional services. Built for clarity, speed, and trust.
-                    </p>
+            Streamline your client onboarding with intelligent systems designed for accuracy, speed, and conversion. Built for professional firms that value excellence.
+          </p>
 <div class="flex flex-wrap gap-4">
-<button class="bg-primary-container text-on-primary font-button text-button px-8 py-4 rounded hover:shadow-lg transition-all active:scale-95">
-                            Start Your Trial
-                        </button>
-<button class="border border-primary-container text-primary-container font-button text-button px-8 py-4 rounded hover:bg-surface-container transition-all active:scale-95">
-                            View Case Studies
-                        </button>
+<button class="bg-primary-container text-white px-8 py-4 rounded-lg font-button text-button hover:opacity-90 transition-all">
+              Schedule a Consultation
+            </button>
+<button class="border border-[#0D4A5E] text-[#0D4A5E] px-8 py-4 rounded-lg font-button text-button hover:bg-slate-50 transition-all">
+              View Solutions
+            </button>
 </div>
 </div>
-<div class="lg:col-span-6 relative">
-<div class="aspect-square rounded-xl bg-surface-container overflow-hidden shadow-sm border border-outline-variant">
-<img alt="Professional meeting" class="w-full h-full object-cover opacity-90" data-alt="Modern minimalist office interior with clean lines, soft natural lighting through large windows, and a subtle professional atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwAxioyPqb7rHU5u2FH-cnW-dvCDNM2eT7olJdRFG4WofPZFWq6fUIiPCzlL5ccjifFyRbz5d6k-nosKKbdEtYHbhunFxhI8XBcVmMawTQIuHlauZNhs3g2K4w8Iqn42sH-Cdsq-VoR1yCJYl3lxAurdpzRHUsNqpN1tQXfnSWOTofRR9B_1PBk4uLBcp8VkRs2OxGCkBaClHXxJdEjQarSp-6IWkdOOIv8CXhxLWO5BAn17PeI3NGzg7epksLFkvbRzqFO42BBtU"/>
-</div>
-<!-- Accent Element -->
-<div class="absolute -bottom-6 -left-6 bg-primary-fixed p-8 rounded-lg shadow-xl border border-white/50 hidden md:block">
-<div class="text-primary font-h2 text-h2">99.8%</div>
-<div class="text-on-primary-fixed-variant font-label-sm text-label-sm">Uptime Reliability</div>
-</div>
-</div>
-</div>
-<!-- Contact Section -->
-<section class="bg-surface py-section-padding">
-<div class="max-w-7xl mx-auto px-8">
-<div class="text-center mb-16">
-<h2 class="font-h2 text-h2 text-primary mb-4">Connect With Our Experts</h2>
-<p class="font-body-md text-body-md text-secondary max-w-2xl mx-auto">
-                        Ready to elevate your intake process? Our specialists are here to help you design a solution that fits your unique business needs.
-                    </p>
-</div>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
-<!-- Contact Form Area -->
-<div class="lg:col-span-7 bg-white p-10 rounded-xl border border-[#E0E2E0] shadow-sm">
-<form class="space-y-6">
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-<div class="space-y-2">
-<label class="font-label-sm text-label-sm text-on-surface-variant block">Full Name</label>
-<input class="w-full px-4 py-3 border border-[#C4C7C5] rounded focus:ring-2 focus:ring-primary-container focus:border-primary-container outline-none transition-all" placeholder="Jane Doe" type="text"/>
-</div>
-<div class="space-y-2">
-<label class="font-label-sm text-label-sm text-on-surface-variant block">Email Address</label>
-<input class="w-full px-4 py-3 border border-[#C4C7C5] rounded focus:ring-2 focus:ring-primary-container focus:border-primary-container outline-none transition-all" placeholder="jane@example.com" type="email"/>
-</div>
-</div>
-<div class="space-y-2">
-<label class="font-label-sm text-label-sm text-on-surface-variant block">Subject</label>
-<input class="w-full px-4 py-3 border border-[#C4C7C5] rounded focus:ring-2 focus:ring-primary-container focus:border-primary-container outline-none transition-all" placeholder="How can we help?" type="text"/>
-</div>
-<div class="space-y-2">
-<label class="font-label-sm text-label-sm text-on-surface-variant block">Message</label>
-<textarea class="w-full px-4 py-3 border border-[#C4C7C5] rounded focus:ring-2 focus:ring-primary-container focus:border-primary-container outline-none transition-all resize-none" placeholder="Tell us about your project requirements..." rows="5"></textarea>
-</div>
-<button class="w-full bg-primary-container text-on-primary font-button text-button py-4 rounded-lg hover:bg-primary transition-all active:scale-[0.98] flex items-center justify-center gap-2" type="submit">
-<span>Send Message</span>
-<span class="material-symbols-outlined" data-icon="send">send</span>
-</button>
-</form>
-</div>
-<!-- Contact Info Area -->
-<div class="lg:col-span-5 flex flex-col justify-between py-4">
-<div class="space-y-10">
-<div class="flex gap-6 items-start">
-<div class="w-12 h-12 bg-primary-fixed flex items-center justify-center rounded-lg flex-shrink-0">
-<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
-</div>
-<div>
-<h4 class="font-h2 text-body-lg font-bold text-primary mb-1">Global Headquarters</h4>
-<p class="text-secondary">100 Executive Way, Suite 400<br/>San Francisco, CA 94105</p>
-</div>
-</div>
-<div class="flex gap-6 items-start">
-<div class="w-12 h-12 bg-primary-fixed flex items-center justify-center rounded-lg flex-shrink-0">
-<span class="material-symbols-outlined text-primary" data-icon="mail">mail</span>
-</div>
-<div>
-<h4 class="font-h2 text-body-lg font-bold text-primary mb-1">Email Inquiry</h4>
-<p class="text-secondary">solutions@prointake.com<br/>support@prointake.com</p>
-</div>
-</div>
-<div class="flex gap-6 items-start">
-<div class="w-12 h-12 bg-primary-fixed flex items-center justify-center rounded-lg flex-shrink-0">
-<span class="material-symbols-outlined text-primary" data-icon="call">call</span>
-</div>
-<div>
-<h4 class="font-h2 text-body-lg font-bold text-primary mb-1">Direct Contact</h4>
-<p class="text-secondary">+1 (800) 555-0192<br/>Mon - Fri: 9am - 6pm EST</p>
-</div>
-</div>
-</div>
-<!-- Map Placeholder -->
-<div class="mt-12 rounded-xl overflow-hidden h-64 relative border border-outline-variant shadow-sm grayscale hover:grayscale-0 transition-all duration-500">
-<img alt="Office Map" class="w-full h-full object-cover" data-alt="A stylized minimalist map of a city financial district with clean aesthetic and muted professional colors" data-location="San Francisco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgTe2TC8iiMqxNX7_zYWKXYyOYUcEd1p-5Dw9-a4l-bThslIsJy1eNqvfEezyP4ORbIxWlJtgpesNFxqKwbGqUW5BQDLkJri5ERQAF3ZoMSybMIbf3a5VnXYP2Yy8_doas2Fbda3Km4wzqpvpL0cjCEcNd0CNwDOR7BNQdeNuZWDgUmhWBh8WfS3BK5N6kvaTnb6RV0DCxZPlpCXU3TD92le1No_SEKllv01Eu8xabA09R7544BGT0kkNSdseQjMl2lqmBGqSdu7E"/>
-<div class="absolute inset-0 bg-primary/10 pointer-events-none"></div>
-</div>
+<div class="lg:col-span-5 relative">
+<div class="w-full aspect-square bg-surface-container rounded-2xl relative overflow-hidden shadow-sm">
+<img alt="" class="w-full h-full object-cover" data-alt="minimalist architectural detail of a modern glass skyscraper with sharp lines and deep teal reflections under a clear blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf5b1x0q_eDdvpQOSlZmTperiwUqUFj03hIfgQ6p8sCVM06FQ_23s314dUjPWwsur5VrYXPmgDnZ2Vg1A6Q6STvaMl4Ztv-gk4fVXNj-0O_EldZH7zPT-j6S0rwHmblECVX2-DSF0pRaxOgi9SLIyy8UkdkRYimVXnTFOTstqJGpNJf-82tDjuUJDL1JjRhOvxsn9y6y0fnwvdreuRX2RYbJLpcP7Mv3GX0o9BYyYptInn5u5aKkHdxySDEmOZELQIVIXIMgDuu5g"/>
+<div class="absolute inset-0 bg-primary/5"></div>
 </div>
 </div>
 </div>
 </section>
-</section></main>
+<!-- Connect With Our Experts Section -->
+<section class="bg-[#F8F9FA] py-[80px]">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="font-h2 text-h2 text-primary mb-4">Connect With Our Experts</h2>
+<p class="font-body-md text-body-md text-secondary max-w-2xl mx-auto">
+            Ready to optimize your intake process? Our specialist team is standing by to design a solution tailored to your professional workflows.
+          </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Contact Info -->
+<div class="lg:col-span-5 space-y-8">
+<div class="p-8 bg-white border border-slate-200 rounded-xl space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 bg-primary-container/10 flex items-center justify-center rounded-lg text-primary-container">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div>
+<h4 class="font-h2 text-[18px] text-primary">Headquarters</h4>
+<p class="text-slate-600 mt-1">1200 Financial District, Suite 400<br/>San Francisco, CA 94104</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 bg-primary-container/10 flex items-center justify-center rounded-lg text-primary-container">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div>
+<h4 class="font-h2 text-[18px] text-primary">Email Us</h4>
+<p class="text-slate-600 mt-1">solutions@prointake.com</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 bg-primary-container/10 flex items-center justify-center rounded-lg text-primary-container">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div>
+<h4 class="font-h2 text-[18px] text-primary">Call Us</h4>
+<p class="text-slate-600 mt-1">+1 (888) 420-9000</p>
+</div>
+</div>
+</div>
+<div class="rounded-xl overflow-hidden h-[240px] border border-slate-200">
+<img alt="" class="w-full h-full object-cover" data-alt="clean minimal stylized map of downtown San Francisco showing financial district streets in a neutral gray and teal color palette" data-location="San Francisco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbIJxmXExH-R3kFAxQlE2HtOUnw22l43XQIW2T2mo2tciEF_JjqUOL7E0czFKyFzFvl1Rr2mm4AT5BSfmWwrFPLxEi5hB9rcx80u-ORjufhNw511BDIrdkDlCeA66s-ESMjfo_bCqKPqmsYLQ748OiF3jsbO5mc62XFS0DYDt8SU4rV16lYVd_GRzxdX5aJcZ74Ek4s8uk6wKQuXiqQHHLP6-BPPXf3096VPRk0UnhfhGeIMsmHOLH9w0WQwRk6efm05O-IvkzyQ4"/>
+</div>
+</div>
+<!-- Contact Form -->
+<div class="lg:col-span-7">
+<form class="bg-white p-8 lg:p-12 border border-slate-200 rounded-xl space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-secondary block" for="name">Name</label>
+<input class="w-full border-[#C4C7C5] focus:ring-0 focus:border-[#0D4A5E] focus:border-2 rounded px-4 py-3 bg-white text-on-surface" id="name" name="name" placeholder="Enter your full name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-secondary block" for="email">Email</label>
+<input class="w-full border-[#C4C7C5] focus:ring-0 focus:border-[#0D4A5E] focus:border-2 rounded px-4 py-3 bg-white text-on-surface" id="email" name="email" placeholder="email@company.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-secondary block" for="subject">Subject</label>
+<select class="w-full border-[#C4C7C5] focus:ring-0 focus:border-[#0D4A5E] focus:border-2 rounded px-4 py-3 bg-white text-on-surface" id="subject" name="subject">
+<option>General Inquiry</option>
+<option>Product Solutions</option>
+<option>Request for Expertise</option>
+<option>Support</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-secondary block" for="message">Message</label>
+<textarea class="w-full border-[#C4C7C5] focus:ring-0 focus:border-[#0D4A5E] focus:border-2 rounded px-4 py-3 bg-white text-on-surface" id="message" name="message" placeholder="How can we help you?" rows="4"></textarea>
+<span class="font-label-sm text-slate-500 text-[12px]">Please include any specific professional requirements.</span>
+</div>
+<button class="w-full bg-primary-container text-white py-4 rounded-lg font-button text-button hover:opacity-90 active:scale-[0.99] transition-all" type="submit">
+                Send Message
+              </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
 <!-- Footer -->
-<footer class="bg-[#F8F9FA] dark:bg-slate-900 border-t border-[#E0E2E0] dark:border-slate-800 w-full py-16">
-<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
-<div class="flex flex-col gap-4">
-<div class="text-lg font-black text-[#0D4A5E] dark:text-cyan-100 font-['Manrope']">ProIntake</div>
-<div class="font-['Manrope'] text-xs text-slate-500 dark:text-slate-400">© 2024 ProIntake Solutions. All rights reserved.</div>
+<footer class="bg-white border-t border-slate-200">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 py-12 max-w-7xl mx-auto gap-8">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="text-lg font-bold text-[#0D4A5E]">ProIntake</div>
+<p class="font-sans text-xs uppercase tracking-widest text-slate-500">© 2024 ProIntake Systems. All rights reserved.</p>
 </div>
-<div class="flex gap-8 font-['Manrope'] text-xs text-slate-500 dark:text-slate-400">
-<a class="hover:text-[#0D4A5E] hover:underline underline-offset-4 transition-opacity duration-150" href="#">Privacy Policy</a>
-<a class="hover:text-[#0D4A5E] hover:underline underline-offset-4 transition-opacity duration-150" href="#">Terms of Service</a>
-<a class="hover:text-[#0D4A5E] hover:underline underline-offset-4 transition-opacity duration-150" href="#">Security</a>
-<a class="hover:text-[#0D4A5E] hover:underline underline-offset-4 transition-opacity duration-150" href="#">Careers</a>
-</div>
-<div class="flex gap-4">
-<a class="text-slate-400 hover:text-primary transition-colors" href="#">
-<span class="material-symbols-outlined" data-icon="public">public</span>
-</a>
-<a class="text-slate-400 hover:text-primary transition-colors" href="#">
-<span class="material-symbols-outlined" data-icon="hub">hub</span>
-</a>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-sans text-xs uppercase tracking-widest text-slate-500 hover:text-[#0D4A5E] transition-colors" href="#">Privacy Policy</a>
+<a class="font-sans text-xs uppercase tracking-widest text-slate-500 hover:text-[#0D4A5E] transition-colors" href="#">Terms of Service</a>
+<a class="font-sans text-xs uppercase tracking-widest text-slate-500 hover:text-[#0D4A5E] transition-colors" href="#">Security</a>
+<a class="font-sans text-xs uppercase tracking-widest text-slate-500 hover:text-[#0D4A5E] transition-colors" href="#">Cookie Settings</a>
 </div>
 </div>
 </footer>
