@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary-container": "#613c0f",
+                        "secondary-container": "#d4e6e5",
+                        "on-surface": "#191c1d",
+                        "on-surface-variant": "#40484c",
+                        "on-primary-fixed-variant": "#124d61",
+                        "surface-dim": "#d9dadb",
+                        "on-tertiary-container": "#dca771",
+                        "surface-tint": "#306579",
+                        "outline": "#71787c",
+                        "on-tertiary-fixed-variant": "#643e11",
+                        "surface-container": "#edeeef",
+                        "surface-variant": "#e1e3e4",
+                        "tertiary-fixed": "#ffdcbd",
+                        "secondary-fixed": "#d4e6e5",
+                        "on-primary-container": "#86b9d0",
+                        "on-secondary-fixed-variant": "#3a4a49",
+                        "surface-container-low": "#f3f4f5",
+                        "background": "#f8f9fa",
+                        "on-primary": "#ffffff",
+                        "secondary": "#516161",
+                        "surface": "#f8f9fa",
+                        "tertiary": "#462700",
+                        "on-secondary-fixed": "#0e1e1e",
+                        "on-primary-fixed": "#001f2a",
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#9bcee6",
+                        "on-tertiary-fixed": "#2c1600",
+                        "on-background": "#191c1d",
+                        "surface-bright": "#f8f9fa",
+                        "surface-container-highest": "#e1e3e4",
+                        "inverse-primary": "#9bcee6",
+                        "tertiary-fixed-dim": "#f3bc84",
+                        "secondary-fixed-dim": "#b8cac9",
+                        "outline-variant": "#c0c8cc",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#576867",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#2e3132",
+                        "primary-fixed": "#bce9ff",
+                        "primary": "#003242",
+                        "primary-container": "#0d4a5e",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#e7e8e9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "section-padding": "80px",
+                        "gutter": "24px",
+                        "container-max": "1200px",
+                        "unit": "8px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "button": ["Inter"],
+                        "h2": ["Manrope"],
+                        "h1": ["Manrope"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "button": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                        "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background font-body-md text-on-background">
+<!-- TopNavBar -->
+<nav class="bg-white dark:bg-slate-900 border-b border-[#E0E2E0] dark:border-slate-800 docked full-width top-0 z-50 fixed w-full">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto font-['Manrope'] antialiased">
+<div class="text-xl font-bold tracking-tight text-[#0D4A5E] dark:text-[#146B87]">ProIntake</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#0D4A5E] dark:text-[#146B87] font-bold border-b-2 border-[#0D4A5E] pb-1 hover:text-[#0D4A5E] dark:hover:text-white transition-all duration-200" href="#">Solutions</a>
+<a class="text-gray-600 dark:text-gray-400 font-medium hover:text-[#0D4A5E] dark:hover:text-white transition-all duration-200" href="#">Services</a>
+<a class="text-gray-600 dark:text-gray-400 font-medium hover:text-[#0D4A5E] dark:hover:text-white transition-all duration-200" href="#">Pricing</a>
+<a class="text-gray-600 dark:text-gray-400 font-medium hover:text-[#0D4A5E] dark:hover:text-white transition-all duration-200" href="#">Resources</a>
+<a class="text-gray-600 dark:text-gray-400 font-medium hover:text-[#0D4A5E] dark:hover:text-white transition-all duration-200" href="#">Company</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-[#0D4A5E] dark:text-[#146B87] font-medium active:opacity-80 transition-opacity">Log In</button>
+<button class="bg-[#0D4A5E] text-white px-6 py-2.5 rounded-lg font-button text-button hover:opacity-90 active:opacity-80 transition-all">Get Started</button>
+</div>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="py-20 px-8 max-w-7xl mx-auto text-center">
+<div class="inline-block px-4 py-1.5 mb-6 rounded-full bg-secondary-container text-[#0D4A5E] font-label-sm text-label-sm uppercase tracking-wider">
+                Precision Managed
+            </div>
+<h1 class="font-h1 text-h1 text-primary mb-6 max-w-3xl mx-auto">Our Solutions</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                Optimize your workflow with our suite of enterprise-grade intake and data management tools designed for reliability and seamless integration.
+            </p>
+</section>
+<!-- Solutions Grid -->
+<section class="py-20 px-8 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Solution Card 1 -->
+<div class="bg-white p-10 border border-[#E0E2E0] transition-all hover:border-[#0D4A5E] group">
+<div class="w-14 h-14 bg-secondary-container flex items-center justify-center mb-8 rounded-lg group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-[#0D4A5E] group-hover:text-white" data-icon="smart_toy">smart_toy</span>
+</div>
+<h3 class="font-h2 text-h2 text-primary mb-4 text-2xl">Automated Intake</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Leverage AI-driven processing to capture, validate, and route incoming data without manual intervention.
+                        </p>
+<a class="mt-8 inline-flex items-center text-[#0D4A5E] font-semibold gap-2 hover:gap-3 transition-all" href="#">
+                            Learn More <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<!-- Solution Card 2 -->
+<div class="bg-white p-10 border border-[#E0E2E0] transition-all hover:border-[#0D4A5E] group">
+<div class="w-14 h-14 bg-secondary-container flex items-center justify-center mb-8 rounded-lg group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-[#0D4A5E] group-hover:text-white" data-icon="person_add">person_add</span>
+</div>
+<h3 class="font-h2 text-h2 text-primary mb-4 text-2xl">Client Onboarding</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Create frictionless digital experiences that reduce drop-off rates and accelerate the client acquisition lifecycle.
+                        </p>
+<a class="mt-8 inline-flex items-center text-[#0D4A5E] font-semibold gap-2 hover:gap-3 transition-all" href="#">
+                            Learn More <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<!-- Solution Card 3 -->
+<div class="bg-white p-10 border border-[#E0E2E0] transition-all hover:border-[#0D4A5E] group">
+<div class="w-14 h-14 bg-secondary-container flex items-center justify-center mb-8 rounded-lg group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-[#0D4A5E] group-hover:text-white" data-icon="database">database</span>
+</div>
+<h3 class="font-h2 text-h2 text-primary mb-4 text-2xl">Data Integration</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Sync critical intake information across your entire tech stack with secure, real-time API connections.
+                        </p>
+<a class="mt-8 inline-flex items-center text-[#0D4A5E] font-semibold gap-2 hover:gap-3 transition-all" href="#">
+                            Learn More <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-8">
+<div class="max-w-5xl mx-auto bg-primary-container rounded-xl overflow-hidden relative">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<img alt="" class="w-full h-full object-cover" data-alt="abstract geometric pattern of subtle lines and circles on a deep teal background for corporate texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOKJFy0AHWlDqRLb8I44qc9Rl2B4IZsUDg2HmbMMdSuVcR2QgppCAKBkcAqe6_7UH7FpkYR-jZIOn2t02DRRR8-iSwUHMyg1ZKk6hj574UH82rO9cAUJ6e70NbqxNbAzwUTvoatWXzeqCTWuRXcmol043ENkGDpShbU-VIUNoH6c41tr-QG7l6Al3jP0YEbsPEB-IEmHH5b1zfmVkrxZuLaF_XGiLLaaf-EvMu0Tw4I9dulBQ5zBpQifDv5KlA85mIUmEc_vsnVRw"/>
+</div>
+<div class="relative z-10 px-12 py-16 text-center text-white">
+<h2 class="font-h1 text-h1 mb-6">Ready to get started?</h2>
+<p class="font-body-lg text-body-lg mb-10 text-on-primary-container max-w-xl mx-auto">
+                        Join hundreds of enterprises transforming their intake operations with ProIntake's precision tools.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-white text-primary px-8 py-4 rounded-lg font-button text-button hover:bg-surface-container transition-all">Schedule a Demo</button>
+<button class="border border-white text-white px-8 py-4 rounded-lg font-button text-button hover:bg-white/10 transition-all">View Documentation</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#F8F9FA] dark:bg-slate-950 border-t border-[#E0E2E0] dark:border-slate-800 full-width py-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full px-8 max-w-7xl mx-auto font-['Manrope'] text-sm">
+<div>
+<div class="text-lg font-semibold text-[#0D4A5E] dark:text-[#146B87] mb-4">ProIntake</div>
+<p class="text-gray-500 dark:text-gray-400 max-w-xs">
+                    Building the future of professional intake with reliability and precision at the core of every interaction.
+                </p>
+<p class="mt-8 text-gray-500 dark:text-gray-400">© 2024 ProIntake Solutions Group. Built for reliability.</p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-3">
+<a class="text-gray-500 dark:text-gray-400 cursor-pointer hover:underline decoration-2 underline-offset-4 transition-all" href="#">Privacy Policy</a>
+<a class="text-gray-500 dark:text-gray-400 cursor-pointer hover:underline decoration-2 underline-offset-4 transition-all" href="#">Terms of Service</a>
+</div>
+<div class="flex flex-col gap-3">
+<a class="text-gray-500 dark:text-gray-400 cursor-pointer hover:underline decoration-2 underline-offset-4 transition-all" href="#">Security</a>
+<a class="text-gray-500 dark:text-gray-400 cursor-pointer hover:underline decoration-2 underline-offset-4 transition-all" href="#">Contact Support</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
